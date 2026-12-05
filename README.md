@@ -24,11 +24,11 @@ Worked with a SQLite database containing millions of IoT records collected from 
 
 This was also where I became much more confident using Python in practice. I learned how to clarify tasks, research problems independently before asking for help, communicate regularly with my tutor, and improve working solutions through review.
 
-### Accounting Internship
+### Data Management Trainee — ING Hubs Romania Data School
 
-**SAGA**
+**SQL, data modeling, data quality, data governance**
 
-Worked with SAGA accounting software and gained practical experience with real business and accounting workflows. This also gave me a better understanding of how people use specialised software in their day-to-day work.
+I translated business requirements into SQL queries and built conceptual and logical data models. In team exercises, I proposed data quality checks and analyzed governance scenarios involving data ownership, lineage, and controls.
 
 ## Tech stack
 
@@ -44,7 +44,7 @@ Worked with SAGA accounting software and gained practical experience with real b
 
 Python, Streamlit, PostgreSQL, pandas, scikit-learn
 
-Personal application for nutrition, activity, and weight tracking, with analytics dashboards, a What-if simulator, automated tests, and machine learning weight predictions.
+An application for tracking nutrition, activity, and weight, with analytics dashboards, a what-if simulator, automated tests, and machine learning forecasts.
 
 ### [PresenceBoard](https://github.com/stefan1condeescu/presenceboard-attendance)
 
